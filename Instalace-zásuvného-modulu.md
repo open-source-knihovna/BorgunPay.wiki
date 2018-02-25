@@ -23,7 +23,7 @@ Alias /plugin/ "/var/lib/koha/kohadev/plugins/"
 
 Jakmile je nastavení připraveno, budete potřebovat změnit systémovou konfigurační hodnotu UseKohaPlugins v administraci Kohy. Na stránce Nástroje pak najdete odkaz Zásuvné moduly. Aktuální verzi pluginu [stahujte v sekci Releases](https://github.com/open-source-knihovna/SmartWithdrawals/releases).
 
-## Nastavení specifické pro modul GoPay
+## Nastavení specifické pro modul BorgunPay
 **Vyžaduje Kohu verze 16.05 a vyšší.**
 
 Zpět na [rozcestník](https://github.com/open-source-knihovna/GoPay/wiki)
